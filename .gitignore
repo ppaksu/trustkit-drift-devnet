@@ -1,0 +1,6 @@
+*
+!/.gitignore
+!/README.md
+!/drift-demo-devnet.sh
+!/demo_alerts.py
+!/verify_guarded_state.py
